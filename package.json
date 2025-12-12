@@ -1,0 +1,22 @@
+{
+  "name": "permit2-signatures",
+  "version": "1.0.0",
+  "description": "Generate and use Permit2 signatures for ERC20 tokens on Base Testnet",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --loader ts-node/esm src/index.ts",
+    "generate": "node --loader ts-node/esm src/generate-signature.ts",
+    "use-permit": "node --loader ts-node/esm src/use-permit.ts"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.2"
+  }
+}
